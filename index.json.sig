@@ -1,4 +1,4 @@
 {
   "key_id": "k1",
-  "signature": "EuIAoNnzTa/N1L1bn43T31amOb28e5ms8lNcZHsk6YOU6tQouQDl3SYMUdh04VUV6M4hDycBP+ozHD1aXnqsDg=="
+  "signature": "DR2hU6Qnq1lI8acLAfPDZi4/Jf/1aa+cC5XuaY67XJ1Ux6ufa8HBWOTvu3D4Wy0SGnoFwAzB87Rer8IvBYxXAQ=="
 }

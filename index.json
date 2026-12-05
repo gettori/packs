@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-26T18:40:06Z",
-  "expires": "2026-12-10T18:40:06Z",
-  "packs_commit": "0efc922bf9b85cf5960f8ca50c2d828378b9f54e",
+  "generated_at": "2026-12-05T12:14:13Z",
+  "expires": "2026-12-19T12:14:13Z",
+  "packs_commit": "ec2b5b385d35a67e9218101b464438b8eefb88e7",
   "rows": [
     {
       "kind": "lsp",
@@ -2026,7 +2026,7 @@
       "id": "claude",
       "role": null,
       "schema_version": 5,
-      "sha256": "8e40fdc1d615e143a5cddb17e50ce9ea87dc81938f077534ca2cef9cecd3f163",
+      "sha256": "871ec4ac1f969b661b339e855a540a223c55c4611310a77ac9a3073898b99d8d",
       "label": "Claude",
       "description": "Claude Code, with chat over its stream-json protocol",
       "contributor": {
